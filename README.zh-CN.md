@@ -64,6 +64,15 @@ open-computer-use install-codex-mcp
 }
 ```
 
+### Cursor（手动配置）
+
+当前还没有提供 `install-cursor-mcp` 一键安装命令；在 Cursor 中可直接使用上面的 MCP JSON 配置。
+
+配置要点如下：
+
+- `command`: `open-computer-use`
+- `args`: `["mcp"]`
+
 ## 更多
 
 除了直接用上面的 MCP JSON 配置，你也可以用一些内置子命令：
